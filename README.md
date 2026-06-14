@@ -111,11 +111,15 @@ See `dataset/README.md` for details.
 
 ---
 
-## 👨‍💻 Author
+## 👨‍💻 Authors
 
 **Moulik Dotasara**
 
 GitHub: https://github.com/moulik3637
+
+**Kushagra Baranwal**
+
+GitHub: https://github.com/kushagra-baranwal
 
 ---
 
