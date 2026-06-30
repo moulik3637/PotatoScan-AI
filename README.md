@@ -117,9 +117,9 @@ See `dataset/README.md` for details.
 
 GitHub: https://github.com/moulik3637
 
-**Kushagra Baranwal**
+**Razzak**
 
-GitHub: https://github.com/kushagra-baranwal
+GitHub: https://github.com/241212017-ui
 
 ---
 
